@@ -8,3 +8,9 @@ __pycache__/
 
 # Data (usually not versioned)
 data/
+
+# Virtual environments
+.venv/
+aiagent/
+env/
+venv/

@@ -1,0 +1,10 @@
+{
+  "name": "content_generator_agent",
+  "description": "Generates personalized marketing email content",
+  "instruction": "Create personalized email content using customer profile and product data",
+  "tools": [
+    "recommend_products",
+    "generate_email_html",
+    "get_product_details"
+  ]
+}

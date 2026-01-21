@@ -8,6 +8,8 @@ __pycache__/
 
 # Data (usually not versioned)
 data/
+fashion-dataset/
+images/
 
 # Virtual environments
 .venv/
